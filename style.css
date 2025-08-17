@@ -1,0 +1,37 @@
+h1{
+    font-size:45px;
+    background:linear-gradient(rgb(226, 10, 143),rgb(218, 52, 11));
+    background-clip:text;
+    color:transparent;
+}
+#main{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+}
+
+#game-board{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      column-gap:20px;
+      border:3px dashed black;
+}
+
+img{
+    cursor:pointer;
+    width:100;
+    
+
+}
+
+#result-div{
+    background:linear-gradient(rgb(76, 13, 223),rgb(175, 5, 70));
+    background-clip:text;
+    color:transparent;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+}
